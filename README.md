@@ -1,6 +1,17 @@
 ![etapa 7 de 7](https://img.shields.io/badge/etapa-07%20%2F%2007-FF405B?style=flat-square)
 
-# dois crackmes em C++
+# engenharia reversa · quatro crackmes em C++
+
+| desafio | tema | material |
+|---|---|---|
+| 01 | multiplicação e soma | [assembly](primeiro.asm) |
+| 02 | xor | [assembly](segundo.asm) |
+| 03 | ordem dos caracteres | [assembly](terceiro.asm) |
+| 04 | soma acumulada | [assembly](quarto.asm) |
+
+[compilar e resolver os desafios 03 e 04](PALAVRAS.md) · [comparar os executáveis com pefile](https://github.com/tampingforyou/pefile/blob/master/COMPARAR.md)
+
+## desafios 01 e 02
 
 montei dois desafios pequenos pra comparar o código com o assembly que o compilador gera. cada programa recebe um número de 0 a 99. dá pra tentar resolver só pelos arquivos .asm antes de abrir o fonte.
 
